@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MIDNIGHT ROUTE — a horror racer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wrap">
+    <header id="hud">
+      <div class="hud-block">
+        <span class="hud-label">Distance</span>
+        <span id="score">0</span>m
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Fuel</span>
+        <div id="fuel-bar"><div id="fuel-fill"></div></div>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">Lives</span>
+        <span id="lives">🚗 🚗 🚗</span>
+      </div>
+      <button id="ai-toggle" aria-pressed="false">Driver: Human</button>
+    </header>
+
+    <canvas id="game" width="480" height="720"></canvas>
+    <div id="vignette"></div>
+    <div id="static-flash"></div>
+
+    <div id="overlay">
+      <div id="overlay-inner">
+        <h1 id="title">MIDNIGHT&nbsp;ROUTE</h1>
+        <p id="sub">Something is pacing you down County Road 9.</p>
+        <p id="instructions">
+          ← → or A/D to change lanes · hold nothing, just don't stop<br/>
+          Toggle "Driver" to let a built-in autopilot take the wheel.
+        </p>
+        <button id="start-btn">Turn the key</button>
+        <p id="result"></p>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
